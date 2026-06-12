@@ -1,4 +1,8 @@
-		string pluginName = pv.getStringR(sectionName, "PluginName", true);
+// PreView scoring plugin variable map (reference/migration notes)
+// Purpose: track legacy context/system parameter keys and mappings used by ScoringPluginBase.
+// This file is not compiled; keep key names exact to prevent host integration regressions.
+
+string pluginName = pv.getStringR(sectionName, "PluginName", true);
 		string className = pv.getStringR(sectionName, "ClassName", true);
             val = qSystem.getParamValues().getString(section, name, def);
             val = qSystem.getParamValues().getString(section, name, def);
